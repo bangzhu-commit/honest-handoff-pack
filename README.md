@@ -141,3 +141,11 @@ Conversation snippets are not included by default. When included, they are only 
 The skill excludes obvious sensitive files such as `.env`, private keys, local databases, dependency folders, caches, and files that appear to contain credentials.
 
 Still, always review the generated handoff pack before sharing it.
+
+## License
+
+Starting with the commit that adds [LICENSE](LICENSE), this skill and its templates are available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This is a source-available license.
+
+Independent developers may use Claude or Claude Code for their own purposes under Section 2(c). The exclusion applies to Anthropic, its affiliates and the other parties defined in Section 2(a). Using a tool does not grant Anthropic any right to retain, train on, evaluate on or otherwise use the licensed work. Check the service’s data handling terms before uploading it.
+
+Your own files and third-party materials keep their original terms. If you share a pack containing copies or substantial portions of the licensed work, include the required notices and Section 2 as described in Section 1.
